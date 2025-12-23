@@ -21,7 +21,7 @@ const USER_CONFIG = {
       // 使用微信测试号：扫码关注你的微信测试号后生成的一段字符串，在测试号后台能看到
       id: 'o1izq66rREbiVZIU_lQpoh_KASXM',
       // 使用微信测试号：你想对他发送的模板消息的模板ID
-      useTemplateId: 'lDgsD7juHBUPnThcynS37EtlwpOiv4G1QaCsf-57HOY',
+      useTemplateId: '-k9l8UNPxNE_S9oxd70srARvr7JKaBWC1HyVxKBQ5Uk',
       festivals: [
         // 注意：此条配置日期为阳历日期，因为`type`中 “生日” 之前没有 * 符号
         {
